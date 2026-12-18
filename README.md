@@ -1,0 +1,1 @@
+# veryjal-privacidade.
